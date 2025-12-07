@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: microService02_consumer-service
+
+  artemis:
+    mode: native
+    broker-url: tcp://localhost:61616
+    user: artemis
+    password: artemis
+
+server:
+  port: 8082
